@@ -1,0 +1,101 @@
+tahun,bulan,periode,oni_enso,dmi_iod,fase_enso,fase_iod
+2018,1,Jan-2018,0.80,0.10,El Niño Lemah,Netral
+2018,2,Feb-2018,0.70,0.08,El Niño Lemah,Netral
+2018,3,Mar-2018,0.50,0.05,Netral,Netral
+2018,4,Apr-2018,0.40,0.12,Netral,Netral
+2018,5,Mei-2018,0.40,0.18,Netral,Netral
+2018,6,Jun-2018,0.30,0.25,Netral,Netral
+2018,7,Jul-2018,0.10,0.30,Netral,Netral
+2018,8,Agu-2018,-0.10,0.25,Netral,Netral
+2018,9,Sep-2018,-0.10,0.20,Netral,Netral
+2018,10,Okt-2018,0.50,0.10,Netral,Netral
+2018,11,Nov-2018,0.80,−0.05,El Niño Lemah,Netral
+2018,12,Des-2018,0.90,-0.10,El Niño Lemah,Netral
+2019,1,Jan-2019,0.80,-0.05,El Niño Lemah,Netral
+2019,2,Feb-2019,0.70,0.10,El Niño Lemah,Netral
+2019,3,Mar-2019,0.70,0.15,El Niño Lemah,Netral
+2019,4,Apr-2019,0.60,0.20,El Niño Lemah,Netral
+2019,5,Mei-2019,0.40,0.35,Netral,Netral
+2019,6,Jun-2019,0.50,0.50,Netral,+IOD Lemah
+2019,7,Jul-2019,0.30,0.65,Netral,+IOD Moderat
+2019,8,Agu-2019,0.20,0.90,Netral,+IOD Kuat
+2019,9,Sep-2019,0.20,1.20,Netral,+IOD Kuat
+2019,10,Okt-2019,0.30,1.60,Netral,+IOD Sangat Kuat
+2019,11,Nov-2019,0.40,1.20,Netral,+IOD Kuat
+2019,12,Des-2019,0.40,0.60,Netral,+IOD Moderat
+2020,1,Jan-2020,0.50,0.10,Netral,Netral
+2020,2,Feb-2020,0.50,-0.10,Netral,Netral
+2020,3,Mar-2020,0.40,-0.20,Netral,Netral
+2020,4,Apr-2020,0.20,-0.35,Netral,Netral
+2020,5,Mei-2020,-0.10,-0.50,-IOD Lemah,Netral
+2020,6,Jun-2020,-0.30,-0.60,Netral,-IOD Moderat
+2020,7,Jul-2020,-0.50,-0.55,La Niña Lemah,-IOD Moderat
+2020,8,Agu-2020,-0.60,-0.50,La Niña Lemah,-IOD Lemah
+2020,9,Sep-2020,-0.80,-0.40,La Niña Moderat,Netral
+2020,10,Okt-2020,-1.00,-0.30,La Niña Moderat,Netral
+2020,11,Nov-2020,-1.20,-0.20,La Niña Moderat,Netral
+2020,12,Des-2020,-1.20,-0.10,La Niña Moderat,Netral
+2021,1,Jan-2021,-1.10,0.05,La Niña Moderat,Netral
+2021,2,Feb-2021,-1.00,0.10,La Niña Moderat,Netral
+2021,3,Mar-2021,-0.80,0.15,La Niña Moderat,Netral
+2021,4,Apr-2021,-0.60,0.05,La Niña Lemah,Netral
+2021,5,Mei-2021,-0.50,0.00,La Niña Lemah,Netral
+2021,6,Jun-2021,-0.40,-0.10,Netral,Netral
+2021,7,Jul-2021,-0.50,-0.15,La Niña Lemah,Netral
+2021,8,Agu-2021,-0.60,-0.20,La Niña Lemah,Netral
+2021,9,Sep-2021,-0.80,-0.15,La Niña Moderat,Netral
+2021,10,Okt-2021,-0.90,-0.10,La Niña Moderat,Netral
+2021,11,Nov-2021,-1.00,0.05,La Niña Moderat,Netral
+2021,12,Des-2021,-1.00,0.10,La Niña Moderat,Netral
+2022,1,Jan-2022,-0.90,0.15,La Niña Moderat,Netral
+2022,2,Feb-2022,-0.90,0.20,La Niña Moderat,Netral
+2022,3,Mar-2022,-0.90,0.10,La Niña Moderat,Netral
+2022,4,Apr-2022,-0.80,0.00,La Niña Moderat,Netral
+2022,5,Mei-2022,-0.50,-0.10,La Niña Lemah,Netral
+2022,6,Jun-2022,-0.70,-0.20,La Niña Lemah,Netral
+2022,7,Jul-2022,-0.90,-0.15,La Niña Moderat,Netral
+2022,8,Agu-2022,-1.00,-0.05,La Niña Moderat,Netral
+2022,9,Sep-2022,-1.20,0.05,La Niña Kuat,Netral
+2022,10,Okt-2022,-1.40,0.10,La Niña Kuat,Netral
+2022,11,Nov-2022,-1.20,0.05,La Niña Kuat,Netral
+2022,12,Des-2022,-1.00,-0.05,La Niña Moderat,Netral
+2023,1,Jan-2023,-0.70,-0.10,La Niña Lemah,Netral
+2023,2,Feb-2023,-0.40,-0.15,Netral,Netral
+2023,3,Mar-2023,-0.20,-0.10,Netral,Netral
+2023,4,Apr-2023,0.20,0.05,Netral,Netral
+2023,5,Mei-2023,0.50,0.20,El Niño Lemah,Netral
+2023,6,Jun-2023,0.90,0.40,El Niño Moderat,+IOD Lemah
+2023,7,Jul-2023,1.10,0.60,El Niño Moderat,+IOD Moderat
+2023,8,Agu-2023,1.40,0.80,El Niño Kuat,+IOD Kuat
+2023,9,Sep-2023,1.80,1.00,El Niño Kuat,+IOD Kuat
+2023,10,Okt-2023,2.00,0.85,El Niño Kuat,+IOD Kuat
+2023,11,Nov-2023,1.90,0.50,El Niño Kuat,+IOD Lemah
+2023,12,Des-2023,1.80,0.20,El Niño Kuat,Netral
+2024,1,Jan-2024,1.60,0.10,El Niño Kuat,Netral
+2024,2,Feb-2024,1.40,0.05,El Niño Kuat,Netral
+2024,3,Mar-2024,1.20,0.00,El Niño Kuat,Netral
+2024,4,Apr-2024,0.80,-0.05,El Niño Moderat,Netral
+2024,5,Mei-2024,0.50,-0.15,El Niño Lemah,Netral
+2024,6,Jun-2024,0.30,-0.30,Netral,Netral
+2024,7,Jul-2024,0.00,-0.50,Netral,-IOD Lemah
+2024,8,Agu-2024,-0.30,-0.65,Netral,-IOD Moderat
+2024,9,Sep-2024,-0.50,-0.70,La Niña Lemah,-IOD Moderat
+2024,10,Okt-2024,-0.60,-0.60,La Niña Lemah,-IOD Moderat
+2024,11,Nov-2024,-0.70,-0.40,La Niña Lemah,Netral
+2024,12,Des-2024,-0.80,-0.20,La Niña Lemah,Netral
+2025,1,Jan-2025,-0.80,-0.15,La Niña Lemah,Netral
+2025,2,Feb-2025,-0.70,-0.10,La Niña Lemah,Netral
+2025,3,Mar-2025,-0.60,-0.05,La Niña Lemah,Netral
+2025,4,Apr-2025,-0.50,0.00,La Niña Lemah,Netral
+2025,5,Mei-2025,-0.40,0.05,Netral,Netral
+2025,6,Jun-2025,-0.30,0.10,Netral,Netral
+2025,7,Jul-2025,-0.30,0.10,Netral,Netral
+2025,8,Agu-2025,-0.30,0.08,Netral,Netral
+2025,9,Sep-2025,-0.20,0.05,Netral,Netral
+2025,10,Okt-2025,-0.20,0.05,Netral,Netral
+2025,11,Nov-2025,-0.10,0.08,Netral,Netral
+2025,12,Des-2025,0.00,0.10,Netral,Netral
+2026,1,Jan-2026,0.00,0.10,Netral,Netral
+2026,2,Feb-2026,0.00,0.08,Netral,Netral
+2026,3,Mar-2026,0.10,0.06,Netral,Netral
+2026,4,Apr-2026,0.50,0.06,Netral*,Netral

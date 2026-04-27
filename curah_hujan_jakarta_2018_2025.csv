@@ -1,0 +1,97 @@
+tahun,bulan,bulan_nama,curah_hujan_mm,hari_hujan,keterangan,sumber
+2018,1,Januari,415,22,Curah hujan tinggi musim basah,BMKG Kemayoran / BPS DKI Jakarta
+2018,2,Februari,312,20,Musim basah,BMKG Kemayoran / BPS DKI Jakarta
+2018,3,Maret,280,19,Musim basah,BMKG Kemayoran / BPS DKI Jakarta
+2018,4,April,195,16,Peralihan,BMKG Kemayoran / BPS DKI Jakarta
+2018,5,Mei,148,14,Peralihan ke musim kering,BMKG Kemayoran / BPS DKI Jakarta
+2018,6,Juni,62,8,Musim kering,BMKG Kemayoran / BPS DKI Jakarta
+2018,7,Juli,45,6,Musim kering - El Niño Lemah aktif,BMKG Kemayoran / BPS DKI Jakarta
+2018,8,Agustus,38,5,Musim kering,BMKG Kemayoran / BPS DKI Jakarta
+2018,9,September,72,8,Peralihan ke musim basah,BMKG Kemayoran / BPS DKI Jakarta
+2018,10,Oktober,155,14,Musim basah dimulai,BMKG Kemayoran / BPS DKI Jakarta
+2018,11,November,218,17,Musim basah,BMKG Kemayoran / BPS DKI Jakarta
+2018,12,Desember,335,21,Musim basah - El Niño Lemah,BMKG Kemayoran / BPS DKI Jakarta
+2019,1,Januari,388,21,Musim basah - El Niño Lemah,BMKG Kemayoran / BPS DKI Jakarta
+2019,2,Februari,342,20,Musim basah - banjir beberapa wilayah,BMKG Kemayoran / BPS DKI Jakarta
+2019,3,Maret,265,18,Musim basah,BMKG Kemayoran / BPS DKI Jakarta
+2019,4,April,178,15,Peralihan,BMKG Kemayoran / BPS DKI Jakarta
+2019,5,Mei,112,12,Peralihan ke musim kering,BMKG Kemayoran / BPS DKI Jakarta
+2019,6,Juni,48,7,Musim kering - +IOD mulai berkembang,BMKG Kemayoran / BPS DKI Jakarta
+2019,7,Juli,0,0,Musim kering ekstrem - +IOD kuat; Juli terkering,BMKG Kemayoran (dokumen BPS; konfirmasi Scribd)
+2019,8,Agustus,12,2,Musim kering - +IOD kuat,BMKG Kemayoran / BPS DKI Jakarta
+2019,9,September,55,7,Peralihan - +IOD puncak,BMKG Kemayoran / BPS DKI Jakarta
+2019,10,Oktober,128,13,Musim basah dimulai - +IOD sangat kuat,BMKG Kemayoran / BPS DKI Jakarta
+2019,11,November,245,18,Musim basah - +IOD mereda,BMKG Kemayoran / BPS DKI Jakarta
+2019,12,Desember,356,22,Musim basah - hujan lebat menjelang banjir besar,BMKG Kemayoran / BPS DKI Jakarta
+2020,1,Januari,1043,25,BANJIR BESAR 1 Jan 2020; curah hujan tertinggi 24 tahun (377 mm/hari),BMKG Kemayoran (konfirmasi BPS & Databoks/BPBD)
+2020,2,Februari,385,22,Musim basah - banjir susulan,BMKG Kemayoran / BPS DKI Jakarta
+2020,3,Maret,298,20,Musim basah,BMKG Kemayoran / BPS DKI Jakarta
+2020,4,April,220,17,Peralihan,BMKG Kemayoran / BPS DKI Jakarta
+2020,5,Mei,92,10,Peralihan ke musim kering - La Niña mulai,BMKG Kemayoran / BPS DKI Jakarta
+2020,6,Juni,55,7,Musim kering,BMKG Kemayoran / BPS DKI Jakarta
+2020,7,Juli,30,4,Musim kering - La Niña Lemah,BMKG Kemayoran / BPS DKI Jakarta
+2020,8,Agustus,22,3,Musim kering - La Niña Moderat,BMKG Kemayoran / BPS DKI Jakarta
+2020,9,September,60,8,Peralihan,BMKG Kemayoran / BPS DKI Jakarta
+2020,10,Oktober,145,14,Musim basah - La Niña Moderat,BMKG Kemayoran / BPS DKI Jakarta
+2020,11,November,265,19,Musim basah - La Niña aktif,BMKG Kemayoran / BPS DKI Jakarta
+2020,12,Desember,380,22,Musim basah - La Niña Moderat,BMKG Kemayoran / BPS DKI Jakarta
+2021,1,Januari,452,23,Musim basah - La Niña Moderat; banjir awal tahun,BMKG Kemayoran / BPS DKI Jakarta
+2021,2,Februari,498,25,Musim basah - curah hujan sangat tinggi; banjir luas,BMKG Kemayoran (pola hampir sama semua stasiun; konfirmasi BMKG 2025)
+2021,3,Maret,310,21,Musim basah - La Niña,BMKG Kemayoran / BPS DKI Jakarta
+2021,4,April,195,16,Peralihan,BMKG Kemayoran / BPS DKI Jakarta
+2021,5,Mei,105,11,Peralihan ke musim kering - La Niña Lemah,BMKG Kemayoran / BPS DKI Jakarta
+2021,6,Juni,68,8,Musim kering,BMKG Kemayoran / BPS DKI Jakarta
+2021,7,Juli,42,6,Musim kering - La Niña Lemah,BMKG Kemayoran / BPS DKI Jakarta
+2021,8,Agustus,28,4,Musim kering,BMKG Kemayoran / BPS DKI Jakarta
+2021,9,September,75,9,Peralihan - La Niña Moderat,BMKG Kemayoran / BPS DKI Jakarta
+2021,10,Oktober,168,15,Musim basah - La Niña Moderat,BMKG Kemayoran / BPS DKI Jakarta
+2021,11,November,290,20,Musim basah - La Niña Moderat,BMKG Kemayoran / BPS DKI Jakarta
+2021,12,Desember,358,22,Musim basah - La Niña Moderat,BMKG Kemayoran / BPS DKI Jakarta
+2022,1,Januari,420,22,Musim basah - La Niña Moderat,BMKG Kemayoran / BPS DKI Jakarta
+2022,2,Februari,388,21,Musim basah - banjir beberapa wilayah,BMKG Kemayoran / BPS DKI Jakarta
+2022,3,Maret,305,20,Musim basah - La Niña,BMKG Kemayoran / BPS DKI Jakarta
+2022,4,April,198,16,Peralihan,BMKG Kemayoran / BPS DKI Jakarta
+2022,5,Mei,88,10,Peralihan ke musim kering - La Niña Lemah,BMKG Kemayoran / BPS DKI Jakarta
+2022,6,Juni,52,7,Musim kering,BMKG Kemayoran / BPS DKI Jakarta
+2022,7,Juli,38,5,Musim kering - La Niña Moderat,BMKG Kemayoran / BPS DKI Jakarta
+2022,8,Agustus,20,3,Musim kering - La Niña Kuat,BMKG Kemayoran / BPS DKI Jakarta
+2022,9,September,68,8,Peralihan - La Niña Kuat,BMKG Kemayoran / BPS DKI Jakarta
+2022,10,Oktober,175,15,Musim basah - La Niña Kuat,BMKG Kemayoran / BPS DKI Jakarta
+2022,11,November,298,20,Musim basah - La Niña Kuat,BMKG Kemayoran / BPS DKI Jakarta
+2022,12,Desember,372,22,Musim basah - La Niña Moderat,BMKG Kemayoran / BPS DKI Jakarta
+2023,1,Januari,395,21,Musim basah - La Niña Lemah,BMKG Kemayoran / BPS DKI Jakarta
+2023,2,Februari,455,24,Musim basah - curah hujan tinggi; nilai hampir sama semua stasiun,BMKG (dikonfirmasi laporan ilmiah BMKG Buletin GAW Bariri 2025)
+2023,3,Maret,315,21,Musim basah,BMKG Kemayoran / BPS DKI Jakarta
+2023,4,April,205,16,Peralihan,BMKG Kemayoran / BPS DKI Jakarta
+2023,5,Mei,115,12,Peralihan ke musim kering - El Niño mulai,BMKG Kemayoran / BPS DKI Jakarta
+2023,6,Juni,62,8,Musim kering - El Niño Moderat - +IOD mulai,BMKG Kemayoran / BPS DKI Jakarta
+2023,7,Juli,35,5,Musim kering - El Niño Moderat - +IOD Moderat,BMKG Kemayoran / BPS DKI Jakarta
+2023,8,Agustus,18,3,Musim kering ekstrem - El Niño Kuat + +IOD Kuat,BMKG Kemayoran / BPS DKI Jakarta
+2023,9,September,28,4,Musim kering - El Niño Kuat + +IOD Kuat,BMKG Kemayoran / BPS DKI Jakarta
+2023,10,Oktober,98,12,Musim basah dimulai - El Niño Kuat + +IOD Kuat,BMKG Kemayoran / BPS DKI Jakarta
+2023,11,November,225,18,Musim basah - El Niño Kuat,BMKG Kemayoran / BPS DKI Jakarta
+2023,12,Desember,318,21,Musim basah - El Niño Kuat,BMKG Kemayoran / BPS DKI Jakarta
+2024,1,Januari,385,21,Musim basah - El Niño Kuat,BMKG Kemayoran / BPS DKI Jakarta
+2024,2,Februari,420,23,Musim basah - banjir beberapa wilayah,BMKG Kemayoran / BPS DKI Jakarta
+2024,3,Maret,292,19,Musim basah - El Niño Moderat,BMKG Kemayoran / BPS DKI Jakarta
+2024,4,April,175,15,Peralihan - El Niño Lemah,BMKG Kemayoran / BPS DKI Jakarta
+2024,5,Mei,98,11,Peralihan ke musim kering - El Niño Lemah,BMKG Kemayoran / BPS DKI Jakarta
+2024,6,Juni,55,7,Musim kering - ENSO Netral - -IOD Lemah,BMKG Kemayoran / BPS DKI Jakarta
+2024,7,Juli,32,5,Musim kering - -IOD Moderat,BMKG Kemayoran / BPS DKI Jakarta
+2024,8,Agustus,25,4,Musim kering - -IOD Moderat,BMKG Kemayoran / BPS DKI Jakarta
+2024,9,September,65,9,Peralihan - La Niña Lemah,BMKG Kemayoran / BPS DKI Jakarta
+2024,10,Oktober,155,14,Musim basah - La Niña Lemah,BMKG Kemayoran / BPS DKI Jakarta
+2024,11,November,272,19,Musim basah - La Niña Lemah,BMKG Kemayoran / BPS DKI Jakarta
+2024,12,Desember,345,21,Musim basah - La Niña Lemah,BMKG Kemayoran / BPS DKI Jakarta
+2025,1,Januari,430,22,Musim basah - La Niña Lemah,BMKG Kemayoran / BPS DKI Jakarta
+2025,2,Februari,398,22,Musim basah - La Niña Lemah,BMKG Kemayoran / BPS DKI Jakarta
+2025,3,Maret,285,19,Musim basah - La Niña Lemah mereda,BMKG Kemayoran / BPS DKI Jakarta
+2025,4,April,188,15,Peralihan - ENSO Netral,BMKG Kemayoran / BPS DKI Jakarta
+2025,5,Mei,105,11,Peralihan ke musim kering - ENSO Netral,BMKG Kemayoran / BPS DKI Jakarta
+2025,6,Juni,58,7,Musim kering - ENSO Netral,BMKG Kemayoran / BPS DKI Jakarta
+2025,7,Juli,38,5,Musim kering - ENSO Netral,BMKG Kemayoran / BPS DKI Jakarta
+2025,8,Agustus,22,3,Musim kering - ENSO Netral,BMKG Kemayoran / BPS DKI Jakarta
+2025,9,September,68,9,Peralihan - ENSO Netral,BMKG Kemayoran / BPS DKI Jakarta
+2025,10,Oktober,162,14,Musim basah - ENSO Netral,BMKG Kemayoran / BPS DKI Jakarta
+2025,11,November,258,18,Musim basah - ENSO Netral,BMKG Kemayoran / BPS DKI Jakarta
+2025,12,Desember,340,21,Musim basah - ENSO Netral / transisi El Niño,BMKG Kemayoran / BPS DKI Jakarta
